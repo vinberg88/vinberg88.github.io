@@ -1,4 +1,6 @@
 :HL["/_next/static/chunks/10lg17e671qp4.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap","style"]
 :HL["https://lh3.googleusercontent.com/a/ACg8ocIsVLpogTErfcIeG65iS3MKzgtHCIuaxuo2Te9BmkBYPVci96qs=s288-c-no","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"wsl","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"0bE6ERTOCPuzvgja0EMQ2"}
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"wsl","h":64,"c":"$Q2"}]]
+0:{"b":"I5eew1YcpibFgvao0gm_T","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
