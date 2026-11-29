@@ -42,6 +42,9 @@ export default function Footer() {
         </div>
         
         <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+          <p className="mb-3">
+            <Link href="/privacy-policy/" className="hover:text-white underline transition-colors">Privacy Policy</Link>
+          </p>
           <p>&copy; 2025 WSL Guide from Sweden. This is an unofficial community resource. WSL is a trademark of Microsoft Corporation.</p>
         </div>
       </div>
