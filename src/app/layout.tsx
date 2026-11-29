@@ -67,6 +67,12 @@ export default function RootLayout({
 
         
       </head>
+
+
+<amp-auto-ads type="adsense"
+        data-ad-client="ca-pub-7433697633494005">
+</amp-auto-ads>
+      
       <body suppressHydrationWarning>
         <ThemeProvider>
           <Navigation />
