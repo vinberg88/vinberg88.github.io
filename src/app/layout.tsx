@@ -57,7 +57,15 @@ export default function RootLayout({
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
           crossOrigin="anonymous"
+
+<script async custom-element="amp-auto-ads"
+        src="https://cdn.ampproject.org/v0/amp-auto-ads-0.1.js">
+</script>
+          
         />
+
+
+        
       </head>
       <body suppressHydrationWarning>
         <ThemeProvider>
