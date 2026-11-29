@@ -84,6 +84,8 @@ export default function RootLayout({
 }
 
 
+KUKAR
+
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
