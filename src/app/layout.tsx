@@ -69,6 +69,20 @@ export default function RootLayout({
 <amp-auto-ads type="adsense"
         data-ad-client="ca-pub-7433697633494005">
 </amp-auto-ads>
+
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
+     crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-layout="in-article"
+     data-ad-format="fluid"
+     data-ad-client="ca-pub-7433697633494005"
+     data-ad-slot="4043755899"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
       
       <body suppressHydrationWarning>
         <ThemeProvider>
