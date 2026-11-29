@@ -57,33 +57,8 @@ export default function RootLayout({
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
           crossOrigin="anonymous"
-
-<script async custom-element="amp-auto-ads"
-        src="https://cdn.ampproject.org/v0/amp-auto-ads-0.1.js">
-</script>
-          
         />
-       
-     </head>
-
-<amp-auto-ads type="adsense"
-        data-ad-client="ca-pub-7433697633494005">
-</amp-auto-ads>
-
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-7433697633494005"
-     data-ad-slot="4043755899"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
-      
+      </head>
       <body suppressHydrationWarning>
         <ThemeProvider>
           <Navigation />
@@ -96,33 +71,3 @@ export default function RootLayout({
     </html>
   )
 }
-
-
-KUKAR
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-format="fluid"
-     data-ad-layout-key="-6r+di+5g-2m-8y"
-     data-ad-client="ca-pub-7433697633494005"
-     data-ad-slot="6513685761"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
-       <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
-     crossorigin="anonymous"></script>
-<!-- Popup  banner -->
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-7433697633494005"
-     data-ad-slot="4349335666"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
-       
