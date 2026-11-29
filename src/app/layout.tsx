@@ -63,11 +63,8 @@ export default function RootLayout({
 </script>
           
         />
-
-
-        
-      </head>
-
+       
+     </head>
 
 <amp-auto-ads type="adsense"
         data-ad-client="ca-pub-7433697633494005">
@@ -85,3 +82,18 @@ export default function RootLayout({
     </html>
   )
 }
+
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
+     crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-format="fluid"
+     data-ad-layout-key="-6r+di+5g-2m-8y"
+     data-ad-client="ca-pub-7433697633494005"
+     data-ad-slot="6513685761"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+       
