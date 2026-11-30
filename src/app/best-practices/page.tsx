@@ -1,3 +1,7 @@
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
+     crossorigin="anonymous"></script>
+
 export default function BestPracticesPage() {
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
