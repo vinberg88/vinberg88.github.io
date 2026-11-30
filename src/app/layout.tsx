@@ -57,6 +57,11 @@ export default function RootLayout({
      crossorigin="anonymous"></script>
         />
       </head>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
+     crossorigin="anonymous"></script>
+
+      
       <body suppressHydrationWarning>
         <ThemeProvider>
           <Navigation />
