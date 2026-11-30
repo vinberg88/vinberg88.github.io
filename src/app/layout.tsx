@@ -53,13 +53,13 @@ export default function RootLayout({
 })();`,
           }}
         />
+        {/* Google AdSense loader: include once in the document head */}
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
+          crossOrigin="anonymous"
         />
       </head>
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
-     crossorigin="anonymous"></script>
-
-      
       <body suppressHydrationWarning>
         <ThemeProvider>
           <Navigation />
