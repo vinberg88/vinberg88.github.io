@@ -1,3 +1,7 @@
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7433697633494005"
+     crossorigin="anonymous"></script>
+
 import ContactForm from '@/components/ContactForm'
 
 export default function ContactPage() {
